@@ -29,7 +29,7 @@ concurrency:
 jobs:
   promote:
     name: Promote main to stable
-    uses: projectbluefin/actions/.github/workflows/reusable-promote-squash.yml@837850b6100b22c7920476035e7e1c28fdbba67f # v1
+    uses: projectbluefin/actions/.github/workflows/reusable-promote-squash.yml@c2fbf14d383ff29cf59df824255956cb72279a15 # v1
     with:
       variants: >-
         [
